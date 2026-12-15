@@ -1,13 +1,13 @@
 # Gold Gamma Brief — Tuesday Dec 15, 2026
 
-**Spot (XAUUSD):** 3,726.3  |  **Source:** yfinance:GLD+IAU
+**Spot (XAUUSD):** 3,726.2  |  **Source:** yfinance:GLD+IAU
 **Regime:** AMPLIFICATION  |  **Net GEX:** -$0.10B  |  **Net DEX:** +$2.45B  |  **Net VEX:** +$0.06B  |  **Net CEX/day:** -$0.36B
-**Gamma flip:** 3,727.2  |  **Call wall:** 3,735.9  |  **Put wall:** 3,724.9  |  **HVL:** 3,724.9
+**Gamma flip:** 3,727.2  |  **Call wall:** 3,735.8  |  **Put wall:** 3,724.8  |  **HVL:** 3,724.8
 
 ## Game plan
 - Negative gamma / below flip 3,727.2: trending, volatile tape — respect momentum.
-- Breakdowns extend toward the put wall 3,724.9; reclaiming 3,727.2 restores suppression.
-- Rallies can run to the call wall 3,735.9 before dealers cap them.
+- Breakdowns extend toward the put wall 3,724.8; reclaiming 3,727.2 restores suppression.
+- Rallies can run to the call wall 3,735.8 before dealers cap them.
 
 ## Macro backdrop
 **Regime:** MIXED — Dollar and yield signals aren't aligned over the last 5 days.
