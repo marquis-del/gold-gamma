@@ -1,12 +1,12 @@
 {
   "data_source": "yfinance:GLD+IAU",
   "underlying": {
-    "gold": 3724.9,
-    "xauusd": 3724.9,
-    "gc": 3724.9,
-    "gld": 339.13,
+    "gold": 3645.2,
+    "xauusd": 3645.2,
+    "gc": 3645.2,
+    "gld": 332.24,
     "basis_xau_gc": 0.0,
-    "gld_to_gold_ratio": 10.9837,
+    "gld_to_gold_ratio": 10.9715,
     "etf_venues": [
       "GLD",
       "IAU"
@@ -14,136 +14,136 @@
   },
   "regime": {
     "state": "AMPLIFICATION",
-    "net_gex": -98130356.13539702,
-    "net_dex": 2448569430.354471,
-    "net_vex": 61587599.8416807,
-    "net_cex": -357037134.36012197,
+    "net_gex": -472696054.5247258,
+    "net_dex": 1515684609.9159496,
+    "net_vex": 27190745.103165902,
+    "net_cex": -260687321.86278152,
     "flip": {
-      "xauusd": 3725.85,
-      "gc": 3725.85,
-      "gld": 339.22
+      "xauusd": 3670.9,
+      "gc": 3670.9,
+      "gld": 334.58
     }
   },
   "levels_xauusd": {
-    "call_wall": 3734.46,
-    "put_wall": 3723.47,
-    "hvl": 3723.47,
-    "gamma_flip": 3725.85,
+    "call_wall": 3675.46,
+    "put_wall": 3642.54,
+    "hvl": 3642.54,
+    "gamma_flip": 3670.9,
     "secondary": [
-      3745.44,
-      3767.41,
-      3747.92
+      3609.63,
+      3653.52,
+      3631.57
     ]
   },
   "round_confluence": {
     "call_wall": {
       "is_confluence": false,
-      "nearest_round": 3750.0
+      "nearest_round": 3700.0
     },
     "put_wall": {
-      "is_confluence": false,
-      "nearest_round": 3700.0
+      "is_confluence": true,
+      "nearest_round": 3650.0
     },
     "hvl": {
-      "is_confluence": false,
-      "nearest_round": 3700.0
+      "is_confluence": true,
+      "nearest_round": 3650.0
     },
     "gamma_flip": {
       "is_confluence": false,
-      "nearest_round": 3750.0
+      "nearest_round": 3650.0
     },
     "step": 50.0,
     "tolerance": 10.0,
     "note": "Round levels are where institutional /GC futures gamma and ETF (GLD) gamma are most likely to align -- this book is GLD-proxy only until dxFeed is live, so treat round-number confluence as the higher-confidence levels."
   },
   "levels_gc": {
-    "call_wall": 3734.4556617292137,
-    "put_wall": 3723.471968606481,
-    "hvl": 3723.471968606481,
-    "gamma_flip": 3725.847330227451,
+    "call_wall": 3675.4583435941277,
+    "put_wall": 3642.543791263434,
+    "hvl": 3642.543791263434,
+    "gamma_flip": 3670.8951258944203,
     "secondary": [
-      3745.439354851947,
-      3767.4067410974126,
-      3747.922873477617
+      3609.62923893274,
+      3653.5153087069984,
+      3631.572273819869
     ]
   },
   "levels_gld": {
-    "call_wall": 340.0,
-    "put_wall": 339.0,
-    "hvl": 339.0
+    "call_wall": 335.0,
+    "put_wall": 332.0,
+    "hvl": 332.0
   },
   "ladder": [
     {
-      "strike_xau": 4176.26,
-      "strike_gold": 4176.26,
-      "call_gex": 23443119.19,
+      "strike_xau": 3730.32,
+      "strike_gold": 3730.32,
+      "call_gex": 24087827.66,
       "put_gex": 0.0
     },
     {
-      "strike_xau": 4069.17,
-      "strike_gold": 4069.17,
-      "call_gex": 17670041.86,
-      "put_gex": -1414505.85
+      "strike_xau": 3708.37,
+      "strike_gold": 3708.37,
+      "call_gex": 4651806.45,
+      "put_gex": -8165321.81
     },
     {
-      "strike_xau": 3767.41,
-      "strike_gold": 3767.41,
-      "call_gex": 114883438.18,
-      "put_gex": -6688027.73
+      "strike_xau": 3686.43,
+      "strike_gold": 3686.43,
+      "call_gex": 5790524.09,
+      "put_gex": -10336253.02
     },
     {
-      "strike_xau": 3756.42,
-      "strike_gold": 3756.42,
-      "call_gex": 17555681.04,
-      "put_gex": -11407180.68
+      "strike_xau": 3675.46,
+      "strike_gold": 3675.46,
+      "call_gex": 34604461.43,
+      "put_gex": -46644080.57
     },
     {
-      "strike_xau": 3747.92,
-      "strike_gold": 3747.92,
-      "call_gex": 37133744.72,
-      "put_gex": -41990100.28
+      "strike_xau": 3664.49,
+      "strike_gold": 3664.49,
+      "call_gex": 7067611.59,
+      "put_gex": -5405738.04
     },
     {
-      "strike_xau": 3745.44,
-      "strike_gold": 3745.44,
-      "call_gex": 80616270.11,
-      "put_gex": -94932588.46
+      "strike_xau": 3653.52,
+      "strike_gold": 3653.52,
+      "call_gex": 33851050.09,
+      "put_gex": -87980392.57
     },
     {
-      "strike_xau": 3734.46,
-      "strike_gold": 3734.46,
-      "call_gex": 203555137.99,
-      "put_gex": -15688261.63
+      "strike_xau": 3642.54,
+      "strike_gold": 3642.54,
+      "call_gex": 16177478.13,
+      "put_gex": -161073973.92
     },
     {
-      "strike_xau": 3723.47,
-      "strike_gold": 3723.47,
-      "call_gex": 4443665.05,
-      "put_gex": -327886960.53
+      "strike_xau": 3631.57,
+      "strike_gold": 3631.57,
+      "call_gex": 6036307.73,
+      "put_gex": -65613776.02
     },
     {
-      "strike_xau": 3712.49,
-      "strike_gold": 3712.49,
-      "call_gex": 0.0,
-      "put_gex": -32634569.0
+      "strike_xau": 3620.6,
+      "strike_gold": 3620.6,
+      "call_gex": 5295055.68,
+      "put_gex": -39815638.11
     },
     {
-      "strike_xau": 3701.5,
-      "strike_gold": 3701.5,
-      "call_gex": 3183272.46,
-      "put_gex": -42982462.25
+      "strike_xau": 3611.76,
+      "strike_gold": 3611.76,
+      "call_gex": 3105628.23,
+      "put_gex": -11276792.65
     },
     {
-      "strike_xau": 3690.52,
-      "strike_gold": 3690.52,
-      "call_gex": 0.0,
-      "put_gex": -38657323.4
+      "strike_xau": 3609.63,
+      "strike_gold": 3609.63,
+      "call_gex": 2657019.73,
+      "put_gex": -150990897.99
     },
     {
-      "strike_xau": 3679.54,
-      "strike_gold": 3679.54,
-      "call_gex": 9694233.94,
-      "put_gex": -30133826.13
+      "strike_xau": 3598.66,
+      "strike_gold": 3598.66,
+      "call_gex": 3156658.12,
+      "put_gex": -40449808.68
     }
   ],
   "sign_convention": "dealer_long_calls_short_puts",
@@ -151,37 +151,37 @@
     "window_days": 30,
     "dxy": {
       "symbol": "DX-Y.NYB",
-      "level": 105.8,
-      "chg_1d_pct": -0.11,
-      "chg_5d_pct": 1.01
+      "level": 106.14,
+      "chg_1d_pct": -0.14,
+      "chg_5d_pct": 0.2
     },
     "yield_10y_nominal": {
       "symbol": "^TNX",
-      "pct": 4.839,
-      "chg_5d_bp": -16.5
+      "pct": 5.018,
+      "chg_5d_bp": 15.9
     },
     "correlations": {
-      "gold_vs_dxy": -0.12,
-      "gold_vs_spx": 0.53,
-      "gc_vs_gld": 0.9
+      "gold_vs_dxy": -0.19,
+      "gold_vs_spx": 0.58,
+      "gc_vs_gld": 0.88
     },
     "real_yield_10y": {
-      "pct": 2.78,
-      "as_of": "2026-12-14",
-      "chg_5d_bp": -11.0
+      "pct": 2.86,
+      "as_of": "2026-12-17",
+      "chg_5d_bp": 6.0
     },
     "breakeven_inflation_10y": {
-      "pct": 2.07,
-      "as_of": "2026-12-15",
-      "chg_5d_bp": -6.0
+      "pct": 2.14,
+      "as_of": "2026-12-18",
+      "chg_5d_bp": 5.0
     },
     "regime": {
-      "state": "MIXED",
-      "description": "Dollar and yield signals aren't aligned over the last 5 days.",
+      "state": "HEADWIND",
+      "description": "Dollar strengthening and yields rising over 5 days \u2014 both pressure gold.",
       "rate_basis": "real_10y"
     }
   },
-  "asof_utc": "2026-12-15T22:29:18.089930+00:00",
-  "oi_date": "2026-12-14",
+  "asof_utc": "2026-12-21T16:30:54.133009+00:00",
+  "oi_date": "2026-12-20",
   "notes": "OI is prior-session settlement (T+1). Intraday flow not reflected."
 }
