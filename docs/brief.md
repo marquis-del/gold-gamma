@@ -1,17 +1,17 @@
 # Gold Gamma Brief — Monday Dec 21, 2026
 
-**Spot (XAUUSD):** 3,639.6  |  **Source:** yfinance:GLD+IAU
-**Regime:** AMPLIFICATION  |  **Net GEX:** -$0.53B  |  **Net DEX:** +$1.61B  |  **Net VEX:** +$0.03B  |  **Net CEX/day:** -$0.26B
-**Gamma flip:** 3,668.4  |  **Call wall:** 3,655.4 ⭐  |  **Put wall:** 3,611.5  |  **HVL:** 3,644.4 ⭐
+**Spot (XAUUSD):** 3,640.0  |  **Source:** yfinance:GLD+IAU
+**Regime:** AMPLIFICATION  |  **Net GEX:** -$0.57B  |  **Net DEX:** +$1.55B  |  **Net VEX:** +$0.02B  |  **Net CEX/day:** -$0.22B
+**Gamma flip:** 3,671.3  |  **Call wall:** 3,654.7 ⭐  |  **Put wall:** 3,610.8  |  **HVL:** 3,643.7 ⭐
 
 ## Game plan
-- Negative gamma / below flip 3,668.4: trending, volatile tape — respect momentum.
-- Breakdowns extend toward the put wall 3,611.5; reclaiming 3,668.4 restores suppression.
-- Rallies can run to the call wall 3,655.4 before dealers cap them.
+- Negative gamma / below flip 3,671.3: trending, volatile tape — respect momentum.
+- Breakdowns extend toward the put wall 3,610.8; reclaiming 3,671.3 restores suppression.
+- Rallies can run to the call wall 3,654.7 before dealers cap them.
 
 ## Macro backdrop
 **Regime:** HEADWIND — Dollar strengthening and yields rising over 5 days — both pressure gold.
-DXY 106.2 (+0.29% 5d)  |  real 10Y 2.86%  |  gold/DXY corr -0.19  |  gold/SPX corr 0.58
+DXY 106.2 (+0.30% 5d)  |  real 10Y 2.86%  |  gold/DXY corr -0.19  |  gold/SPX corr 0.58
 _GLD-proxy trust check — GC/GLD 30d return correlation: 0.88._
 
 _⭐ = within $10 of a round $50 level — Round levels are where institutional /GC futures gamma and ETF (GLD) gamma are most likely to align -- this book is GLD-proxy only until dxFeed is live, so treat round-number confluence as the higher-confidence levels._
