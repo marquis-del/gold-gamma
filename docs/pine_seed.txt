@@ -1,1 +1,1 @@
-callWall=3613.15,putWall=3602.2,hvl=3602.2,flip=3616.25,s1=3580.3,s2=3591.25,s3=3624.1,regime=AMPLIFICATION
+callWall=3616.05,putWall=3605.1,hvl=3605.1,flip=3625.81,s1=3594.14,s2=3583.18,s3=3627.01,regime=AMPLIFICATION
